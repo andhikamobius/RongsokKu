@@ -345,3 +345,4 @@ tests/                    Pengujian otomatis
 | 2410631170129 | Andhika Eka Pratama         | Arsitektur & Sistem Desain |
 
 Informatika 5B · Fakultas Ilmu Komputer · Universitas Singaperbangsa Karawang
+
